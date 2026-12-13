@@ -1,0 +1,1 @@
+{"description":"A roguelike deckbuilder: descend a flooded glasshouse, grow your deck, prune Mother Root.","name":"the-drowned-conservatory","private":true,"scripts":{"hand-in":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts"},"type":"module"}
